@@ -47,7 +47,6 @@ Java/SpringBoot 백엔드 공부와 여러 프로젝트를 참여하며 개발 �
 |---|---|
 | 2026 ~ 2027 | **GDG on Campus SWU** Core Member |
 | 2025 ~ 2026 | **GDG on Campus SWU** Member |
-| 2026.01 ~ 2026.03 | 대학 연합 프로젝트 **TripleS** BE
 
 <br>
 
