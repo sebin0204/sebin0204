@@ -35,6 +35,7 @@ Java/SpringBoot 백엔드 공부와 여러 프로젝트를 참여하며 개발 �
 
 | 프로젝트 | 설명 | 역할 | 기술 |
 |---|---|---|---|
+| [**안다 (ANDA)**](https://github.com/sebin0204/HultPrize_ISSWU) | 감각이 예민한 사람이 일반 옷 중에서 자신에게 맞는 옷을 찾도록 돕는 AI 옷 검사 서비스 (Hult Prize On Campus SWU, 2026.12) | 팀장 · 백엔드 — ERD, JWT·게스트 인증, 쇼핑몰 리뷰 수집·캐싱, AI 서버 연동, AWS EC2 배포, 사용자 테스트 운영 | Spring Boot, MySQL, Docker, AWS |
 | [**Dual Tales**](https://github.com/sebin0204/Dual-tales) | 다문화 가정을 위한 AI 이중언어 동화 서비스 (GDG SWU Impact Up, 2026.04~05) | 백엔드 전담 — ERD, JWT 인증, AI 서버 연동, Cloud Run 배포 | Spring Boot, MySQL, GCP |
 | [**Toktory**](https://github.com/sebin0204/2026_TRIPLES_TEAM_2_BE) | 소비 패턴을 분석해 미래 소비 행동을 바꾸는 넛지형 AI 가계부 (대학 연합 TripleS 2026, 2026.01~02) | 가계부 · 목표 · 예산 · 소비 패턴 분석 API | Spring Boot, MySQL, Docker |
 | [**이의있음!**](https://github.com/sebin0204/fanch-clearing) | 판정 논란 순간 팬들이 폰을 흔들어 대결하는 실시간 웹 서비스 (젝커톤 AI 바이브톤, 2026.11) | 웹 개발 전담 — Claude AI 바이브코딩, Firebase 실시간 동기화, 배포 | React, Firebase |
